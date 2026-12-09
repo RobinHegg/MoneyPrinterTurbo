@@ -403,6 +403,24 @@ Want to try MoneyPrinterTurbo without setting up a local environment? Run it dir
 
 ## Installation & Deployment 📥
 
+### One-Click Installer
+
+The installer sets up uv, Python 3.11 and all dependencies, creates `config.toml`, adds a launcher and starts the WebUI. FFmpeg comes with the dependencies.
+
+**macOS / Linux**
+
+```shell
+curl -fsSL https://raw.githubusercontent.com/RobinHegg/MoneyPrinterTurbo/main/install.sh | sh
+```
+
+**Windows (PowerShell)**
+
+```powershell
+powershell -ExecutionPolicy Bypass -c "irm https://raw.githubusercontent.com/RobinHegg/MoneyPrinterTurbo/main/install.ps1 | iex"
+```
+
+The project goes to `~/MoneyPrinterTurbo` (`%USERPROFILE%\MoneyPrinterTurbo` on Windows). In a clone, run `sh install.sh` or double-click `install.bat` to install in place instead. Run the installer again to update. Use `--no-start` (`-NoStart` on Windows) to install without starting, and `--dir` (`-InstallDir`) to pick another folder.
+
 ### Install the Official Package with pip
 
 The official PyPI package is **[mpt](https://pypi.org/project/mpt/)**,
